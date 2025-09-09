@@ -1,0 +1,5 @@
+{
+  "name": "Gener. Sesiones Version Actual",
+  "description": "Una aplicación para que los profesores generen planes de lecciones detallados utilizando la API de Gemini. Los usuarios pueden ingresar detalles del curso, grado y tema, y la aplicación generará una sesión de aprendizaje estructurada.",
+  "requestFramePermissions": []
+}
